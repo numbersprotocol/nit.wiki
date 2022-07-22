@@ -15,3 +15,15 @@ Endpoints
     1. Get the current Commit amount of the given Asset CID in the Commit Database.
 1. `commitdb`
     1. Write on chain Commits into the Commit Database. Only the Commit Database has the permission to call it.
+
+Examples
+1. Update an Asset CID
+
+```shell
+curl --location --request POST 'https://node.numbersprotocol.io/api/1.1/wf/commitdb_update' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+  "assetCid": "bafybeie7yzw2afoi36enyuk6hdxgll3y52g3yqeuvehutoxxkxssvbzqre",
+  "dbEndpointUrl": "https://node.numbersprotocol.io/version-test/api/1.1/wf/commitdb"
+}'
+```
