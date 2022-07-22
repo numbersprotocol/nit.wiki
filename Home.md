@@ -4,4 +4,4 @@ We categorize the documents into three types
 
 1. User Guide: general usage
 1. Tutorials: hand-in-hand tutorials based on the user scenarios
-1. [Design](../Design): technical design concepts behind
+1. [Design](https://github.com/numbersprotocol/nit/wiki/Design): technical design concepts behind
