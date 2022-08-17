@@ -7,7 +7,7 @@ Nit borrows Git's design concepts, and the two core concepts are
 
 # Creation Licenses
 
-Here are some commonly used licenses for creations
+Here are some commonly used licenses for creations:
 
 ```
 licenses: {
