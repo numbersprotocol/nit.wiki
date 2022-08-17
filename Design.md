@@ -5,6 +5,47 @@ Nit borrows Git's design concepts, and the two core concepts are
 1. Asset Tree: The update of the Asset.
 1. Commit: An on-chain record including the reference of the linked Asset Tree.
 
+# Creation Licenses
+
+Here are some commonly used licenses for creations
+
+```
+licenses: {
+  "cc-by": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "document": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "cc-by-sa": {
+    "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "document": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "cc-by-nd": {
+    "name": "Creative Commons Attribution-NoDerivatives 4.0 International",
+    "document": "https://creativecommons.org/licenses/by-nd/4.0/"
+  },
+  "cc-by-nc": {
+    "name": "Creative Commons Attribution-NonCommercial 4.0 International",
+    "document": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "cc-by-nc-sa": {
+    "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International",
+    "document": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "cc-by-nc-nd": {
+    "name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International",
+    "document": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "mit": {
+    "name": "mit",
+    "document": "https://opensource.org/licenses/MIT"
+  },
+  "public": {
+    "name": "public-domain",
+    "document": "https://opensource.org/licenses/MIT"
+  }
+}
+```
+
 # Commit Database
 
 Commit Database is an optional cache layer on top of the blockchains for speeding up the access of Commits. Instead of retrieving the Commits on-chain directly, we provide a default Commit Database. You can also create your own by following the interface below.
