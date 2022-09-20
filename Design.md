@@ -5,6 +5,13 @@ Nit borrows Git's design concepts, and the two core concepts are
 1. Asset Tree: The update of the Asset.
 1. Commit: An on-chain record including the reference of the linked Asset Tree.
 
+There are some roles in Asset Tree and Commit:
+
+1. Asset Creator: Who created the asset.
+1. Author: Who creates the Asset Tree.
+1. Committer: Who registers the Commit on chain.
+1. Provider: The integrity service provider who provides smart contracts and APIs.
+
 # Creation Licenses
 
 Here are some commonly used licenses for creations:
