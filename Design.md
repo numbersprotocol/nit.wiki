@@ -12,6 +12,10 @@ There are some roles in Asset Tree and Commit:
 1. Committer: Who registers the Commit on chain.
 1. Provider: The integrity service provider who provides smart contracts and APIs.
 
+## Schema
+
+Refer to [here](https://github.com/numbersprotocol/nit/blob/main/schema/dbml.md) for the latest stable schema.
+
 # Creation Licenses
 
 Here are some commonly used licenses for creations:
